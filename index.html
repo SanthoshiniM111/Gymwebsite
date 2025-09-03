@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitLife Gym</title>
+  <style>
+    /* ---------- Global Styles ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      scroll-behavior: smooth;
+      line-height: 1.6;
+    }
+    header {
+      position: fixed;
+      width: 100%;
+      background: rgb(0, 0, 0);
+      color: #ffffff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 24px;
+      color: #ff4500;
+    }
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav ul li a:hover {
+      color: #ff4500;
+    }
+
+    /* ---------- Hero Section ---------- */
+    .hero {
+      background: url('https://tse1.mm.bing.net/th/id/OIP.SzSBAdJ3lRRB0ICRZB2IHAHaEJ?pid=Api&P=0&h=180') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 50px;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 5px #000;
+    }
+    .hero p {
+      font-size: 20px;
+    }
+
+    /* ---------- Sections ---------- */
+    section {
+      padding: 80px 50px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 36px;
+      margin-bottom: 30px;
+      color: #ff4500;
+    }
+
+    /* Facilities */
+    .facilities {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .facility {
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .facility:hover {
+      transform: scale(1.05);
+    }
+
+    /* Services */
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .service {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+    .service:hover {
+      background: #ff4500;
+      color: #fff;
+    }
+
+    /* Membership Plans */
+    .plans {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+    .plan {
+      background: #fff;
+      border: 2px solid #ff4500;
+      border-radius: 10px;
+      padding: 30px;
+      width: 280px;
+      transition: 0.3s;
+    }
+    .plan h3 {
+      margin-bottom: 15px;
+      font-size: 24px;
+      color: #ff4500;
+    }
+    .plan p {
+      margin-bottom: 10px;
+    }
+    .plan button {
+      background: #ff4500;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    .plan:hover {
+      transform: translateY(-10px);
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>FitLife Gym</h1>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#plans">Plans</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div>
+      <h2>Transform Your Body, Transform Your Life</h2>
+      <p>Join FitLife Gym today and start your fitness journey with us.</p>
+    </div>
+  </section>
+
+  <!-- Facilities -->
+  <section id="facilities">
+    <h2>Our Facilities</h2>
+    <div class="facilities">
+      <div class="facility">🏋️‍♂️ Modern Gym Equipment</div>
+      <div class="facility">💪 Personal Training Zone</div>
+      <div class="facility">🚴 Cardio Area</div>
+      <div class="facility">🧘 Yoga & Meditation Hall</div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">Group Fitness Classes</div>
+      <div class="service">One-on-One Coaching</div>
+      <div class="service">Nutrition Guidance</div>
+      <div class="service">Weight Loss Programs</div>
+    </div>
+  </section>
+
+  <!-- Membership Plans -->
+  <section id="plans">
+    <h2>Membership Plans</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Basic</h3>
+        <p>₹999 / month</p>
+        <p>Access to Gym</p>
+        <p>Cardio Zone</p>
+        <button>Join Now</button>
+      </div>
+      <div class="plan">
+        <h3>Standard</h3>
+        <p>₹1999 / month</p>
+        <p>Gym + Classes</p>
+        <p>Nutrition Guidance</p>
+        <button>Join Now</button>
+      </div>
+      <div class="plan">
+        <h3>Premium</h3>
+        <p>₹2999 / month</p>
+        <p>All Access</p>
+        <p>Personal Trainer</p>
+        <button>Join Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FitLife Gym. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scroll effect for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+</body>
+</html>
